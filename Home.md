@@ -1,5 +1,3 @@
-# AceSegment Wiki Home
-
 ## Alternative Libraries
 
 Here are some alternative seven-segment LED module libraries. I expect this list to become updated somewhat frequently, so let's use this wiki page instead of merging this into the README.md:
