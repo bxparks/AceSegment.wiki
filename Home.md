@@ -22,3 +22,5 @@ Here are some alternative seven-segment LED module libraries. I expect this list
     * https://github.com/LuBossCzech/Led4digit74HC595
     * https://github.com/pseudoVella/shift7seg
     * https://github.com/crapp/sevseg
+    * https://github.com/MiguelPynto/ShiftDisplay
+    * https://github.com/ameer1234567890/ShiftDisplay2
