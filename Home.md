@@ -12,7 +12,7 @@ Here are some alternative seven-segment LED module libraries. I expect this list
     * https://github.com/wayoda/LedControl
     * https://github.com/ozhantr/DigitLedDisplay
 * HT16K33 modules
-    * https://github.com/RobTillaart/HT16K33,
+    * https://github.com/RobTillaart/HT16K33
     * https://github.com/adafruit/Adafruit_LED_Backpack
     * https://github.com/jonpearse/ht16k33-arduino
     * https://github.com/rileyjshaw/Seg16
